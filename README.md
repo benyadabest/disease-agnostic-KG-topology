@@ -2,8 +2,6 @@
 
 **Benjamin Shvartsman (bs828)**
 
-*ML4HSE Final Report | Cornell University | May 2026*
-
 ---
 
 ## 1. Introduction
